@@ -1,0 +1,12 @@
+.navbar-bg{
+    background-color: #2C3E50;
+}
+.navbar-nav .nav-link.active{
+    background-color: teal;
+    color: white;
+    border-radius: 5px;
+}
+
+.nav-link {
+    padding: 5px;
+}

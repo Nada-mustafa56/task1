@@ -1,0 +1,27 @@
+
+
+.star-icon{
+    position: relative;
+}
+
+.star-icon::before{
+    content: "";
+    position: absolute;
+    left: 35%;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: black;
+    width: 10%;
+    height: 3px;
+}
+
+.star-icon::after{
+    content: "";
+    position: absolute;
+    right: 35%;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: black;
+    width: 10%;
+    height: 3px;
+}
